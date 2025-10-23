@@ -6,7 +6,8 @@ bankday/engine/test_bankday
 bankday/engine/dist/
 
 # Output data
-bankday/out/
+*/out/
+*/out_large/
 
 # Editor/OS noise
 *.swp
