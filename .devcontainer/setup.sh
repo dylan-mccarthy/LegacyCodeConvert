@@ -5,6 +5,10 @@ echo "[setup] Verifying Fortran toolchain..."
 command -v gfortran || { echo "gfortran missing"; exit 1; }
 command -v lfortran && echo "lfortran installed (optional)" || echo "lfortran not present"
 
+echo "[setup] Verifying Node.js runtime..."
+command -v node && echo "Node version: $(node -v)" || echo "Node missing"
+command -v npm && echo "npm version: $(npm -v)" || echo "npm missing"
+
 echo "[setup] Creating Python virtual environment for auxiliary scripts..."
 python3 -m venv .venv
 source .venv/bin/activate

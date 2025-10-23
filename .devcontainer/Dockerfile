@@ -19,6 +19,7 @@ RUN apt-get update \
         libfftw3-dev \
         curl ca-certificates \
         unzip \
+        nodejs npm \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
@@ -39,6 +40,9 @@ ENV FC=gfortran \
     CXX=g++ \
     OMPI_ALLOW_RUN_AS_ROOT=1 \
     OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1
+
+# Validate Node install (optional lightweight check)
+RUN node -v && npm -v || echo "Node installation check failed"
 
 # Add a non-root user (vscode already present in base image)
 USER vscode

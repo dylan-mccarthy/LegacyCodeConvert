@@ -8,7 +8,6 @@ bankday/engine/dist/
 # Output data
 bankday/out/
 
-
 # Editor/OS noise
 *.swp
 *.DS_Store
