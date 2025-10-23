@@ -1,0 +1,34 @@
+{
+  "name": "Fortran Dev Container",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "args": {
+      "INSTALL_LFORTRAN": "false"
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "username": "vscode",
+      "uid": 1000,
+      "gid": 1000
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "editor.formatOnSave": true
+      },
+      "extensions": [
+        "ms-vscode.makefile-tools",
+        "llvm-vs-code-extensions.vscode-clangd"
+      ]
+    }
+  },
+  "remoteEnv": {
+    "FC": "gfortran",
+    "FORTRAN_COMPILER": "gfortran"
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "remoteUser": "vscode"
+}
