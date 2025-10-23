@@ -1,0 +1,21 @@
+# Build artifacts
+bankday/engine/*.o
+bankday/engine/*.mod
+bankday/engine/bankday_batch
+bankday/engine/test_bankday
+bankday/engine/dist/
+
+# Output data
+bankday/out/
+
+# Editor/OS noise
+*.swp
+*.DS_Store
+.vscode/
+.idea/
+
+# Archives
+*.tar.gz
+
+# Logs
+*.log

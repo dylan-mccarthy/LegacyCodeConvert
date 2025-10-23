@@ -1,0 +1,4 @@
+trade_id,type,ccy,notional,spot,strike,rate,vol,tenor_years
+T001,EQ_CALL,USD,1000000,100,100,0.020,0.20,0.5
+T002,ZCB,USD,500000,NA,NA,0.030,NA,2.0
+T003,EQ_CALL,USD,250000,95,90,0.015,0.25,1.0
